@@ -1,0 +1,87 @@
+body{
+    font-family:Arial;
+}
+
+.italia,.belgica,.polonia,.alemanha,.inglaterra,.brasil{
+    width:300px;
+    height:180px;
+    margin:20px;
+    border:1px solid #000;
+    position:relative;
+}
+
+.italia,.belgica{
+    display:flex;
+}
+
+.verde{background:green;flex:1;}
+.branco{background:white;flex:1;}
+.vermelho{background:red;flex:1;}
+
+.preto{background:black;flex:1;}
+.amarelo{background:gold;flex:1;}
+
+.polonia .branco{
+    height:90px;
+}
+
+.polonia .vermelho{
+    height:90px;
+    background:red;
+}
+
+.alemanha .preto{
+    height:60px;
+}
+
+.alemanha .vermelho{
+    height:60px;
+}
+
+.alemanha .amarelo{
+    height:60px;
+}
+
+.inglaterra{
+    background:white;
+}
+
+.v1{
+    width:40px;
+    height:180px;
+    background:red;
+    position:absolute;
+    left:130px;
+}
+
+.h1{
+    width:300px;
+    height:40px;
+    background:red;
+    position:absolute;
+    top:70px;
+}
+
+.brasil{
+    background:green;
+}
+
+.losango{
+    width:140px;
+    height:140px;
+    background:gold;
+    transform:rotate(45deg);
+    position:absolute;
+    left:80px;
+    top:20px;
+}
+
+.circulo{
+    width:70px;
+    height:70px;
+    background:blue;
+    border-radius:50%;
+    position:absolute;
+    left:35px;
+    top:35px;
+}

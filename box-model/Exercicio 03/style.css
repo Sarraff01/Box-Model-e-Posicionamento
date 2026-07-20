@@ -1,0 +1,36 @@
+body{
+    margin:0;
+}
+
+div{
+    position:absolute;
+    width:180px;
+    height:70px;
+    text-align:center;
+    color:white;
+}
+
+.esqcima{
+    background:red;
+    top:0;
+    left:0;
+}
+
+.dircima{
+    background:blue;
+    top:0;
+    right:0;
+}
+
+.esqbaixo{
+    background:green;
+    bottom:0;
+    left:0;
+}
+
+.dirbaixo{
+    background:yellow;
+    color:black;
+    bottom:0;
+    right:0;
+}

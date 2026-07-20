@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.cartao{
+    width:350px;
+    background-color:lightblue;
+    border:2px solid black;
+    padding:20px;
+    margin-top:30px;
+    text-align:center;
+}
+
+.cartao img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:2px solid black;
+    margin:15px 0;
+    object-fit:cover;
+}
+
+.nome{
+    font-weight:bold;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.descricao{
+    font-size:16px;
+}

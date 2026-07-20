@@ -1,0 +1,25 @@
+div{
+    width:180px;
+    height:80px;
+    padding:10px;
+    margin:15px;
+    text-align:center;
+    line-height:80px;
+    display:inline-block;
+}
+
+.a{
+    border:3px solid black;
+}
+
+.b{
+    border:3px dashed black;
+}
+
+.c{
+    border:3px dotted black;
+}
+
+.d{
+    border:3px double black;
+}

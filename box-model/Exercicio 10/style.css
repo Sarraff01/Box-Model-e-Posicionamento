@@ -1,0 +1,12 @@
+.aviso{
+    width:500px;
+    background-color:#fff8b3;
+    border:3px solid orange;
+    padding:20px;
+    margin-top:20px;
+    font-family:Verdana, sans-serif;
+}
+
+.aviso h2{
+    margin-top:0;
+}
